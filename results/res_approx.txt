@@ -1,1 +1,0 @@
-worst relative error 2^ 344.2284905345853
