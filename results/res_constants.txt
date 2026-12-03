@@ -1,0 +1,4 @@
+mu 1.16112420098 lambda 1.30357726903
+max reconstruction error of spectral formula 2.19e-260
+C 13.091258 log2 C 3.71053
+log2 of bound 2*C*(mu/lambda)^D0 -429.36935

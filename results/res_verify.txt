@@ -1,0 +1,11 @@
+c irreducible modulo 5: True
+atoms 99 edges 152 closure ok True
+krylov (first 120 shifts, > 99): {'length': True, 1: True, 2: True, 3: True}
+lambda 1.303577269034296391257099112152551890731 True
+second modulus 1.16112420098 roots with modulus > 1: 47
+c(1) -6 c(0) -6 max |c_i| 14
+length 6 (-1, 1)
+1 0 (0, 1)
+2 9 (-3, 2)
+3 -3 (1, 2)
+atoms present after 200 steps 92 absent ['1', '11', '21', '1211', '111221', '312211', '13112221']
