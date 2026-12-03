@@ -2,6 +2,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24783043.svg)](https://doi.org/10.5281/zenodo.24783043)
 
+This repository contains the Python implementation and computational data accompanying the paper:
+
+**Mark Kim, "Fast evaluation of the look-and-say sequence: lengths, digit counts and digits".**
+
 The paper studies the fast evaluation of several properties of the look-and-say sequence, defined by
 
 $$
